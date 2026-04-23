@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Livraria MVC</title>
+</head>
+<body>
+    <h1>Catálogo de Livros (MVP)</h1>
+    <ul>
+        {% for livro in livros %}
+            <li>
+                <strong>{{ livro.titulo }}</strong> - {{ livro.autor }}
+                (R$ {{ livro.preco }})
+            </li>
+        {% empty %}
+            <li>Nenhum livro cadastrado.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
