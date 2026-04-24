@@ -56,7 +56,7 @@ TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
         # ALTERE A LINHA ABAIXO:
-        'DIRS': [],
+        'DIRS': [BASE_DIR / 'livraria'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
