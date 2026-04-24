@@ -1,0 +1,79 @@
+/* --- Variáveis de Cor (Inspiradas em Radix UI / Shadcn) --- */
+:root {
+    --background: #fdfcfb;
+    --foreground: #3e3e3e;
+    --muted: #f1f0ef;
+    --muted-foreground: #706f6c;
+    --popover: #ffffff;
+    --border: #e8e8e7;
+    --input: #e8e8e7;
+    --primary: #81D8D0; /* Tiffany Pastel */
+    --primary-foreground: #ffffff;
+    --accent: #E0BBE4; /* Lilás Pastel */
+    --accent-foreground: #4a3e4b;
+    --radius: 12px;
+}
+
+/* --- Reset & Base --- */
+body, .content-wrapper, .main-header, .brand-link {
+    background-color: var(--background) !important;
+    font-family: 'Inter', -apple-system, sans-serif !important;
+    color: var(--foreground) !important;
+}
+
+/* --- Barra Lateral (Estilo Menubar Radix) --- */
+.main-sidebar {
+    background-color: var(--popover) !important;
+    border-right: 1px solid var(--border) !important;
+    box-shadow: none !important;
+}
+
+#jazzmin-sidebar-list .nav-link {
+    border-radius: var(--radius);
+    margin: 4px 12px;
+    transition: all 0.2s;
+    color: var(--muted-foreground) !important;
+}
+
+#jazzmin-sidebar-list .nav-link:hover {
+    background-color: var(--muted) !important;
+    color: var(--foreground) !important;
+}
+
+#jazzmin-sidebar-list .nav-link.active {
+    background-color: var(--accent) !important;
+    color: var(--accent-foreground) !important;
+    font-weight: 600;
+}
+
+/* --- Cards e Tabelas (Estilo Shadcn/UI) --- */
+.card, .table-responsive {
+    background: var(--popover) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--radius) !important;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05) !important;
+    overflow: hidden;
+}
+
+.card-header {
+    background: transparent !important;
+    border-bottom: 1px solid var(--border) !important;
+    padding: 1.5rem !important;
+}
+
+/* --- Inputs e Botões (Estilo MUI/Radix) --- */
+input[type="text"], input[type="number"], select, textarea {
+    border-radius: 8px !important;
+    border: 1px solid var(--input) !important;
+    padding: 8px 12px !important;
+    background: var(--popover) !important;
+}
+
+.btn-primary, .btn-success, .submit-row input {
+    background-color: var(--primary) !important;
+    border-radius: var(--radius) !important;
+    border: none !important;
+    box-shadow: 0 4px 14px 0 rgba(129, 216, 208, 0.39) !important;
+    text-transform: none !important;
+    font-weight: 500 !important;
+}

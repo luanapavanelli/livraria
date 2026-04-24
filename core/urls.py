@@ -1,7 +1,9 @@
 from django.contrib import admin
-from django.urls import path, include # Não esqueça do 'include'
+from django.urls import path, include
+from livraria.views import lista_livros # Importe sua view aqui
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('livros/', include('livraria.urls')), # Isso conecta com a sua livraria
+    path('', lista_livros, name='lista_livros'), # O caminho vazio '' faz ser a página inicial
+    path('livros/', include('livraria.urls')), # Mantém esse se quiser
 ]
