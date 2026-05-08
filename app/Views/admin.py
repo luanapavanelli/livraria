@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Livro
+from app.Models.models import Livro
 from django.utils.html import format_html
 
 # Configurações básicas do Admin
